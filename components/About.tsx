@@ -10,7 +10,7 @@ export function About() {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
+          viewport={{ once: true }}
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
@@ -22,14 +22,14 @@ export function About() {
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.2 }}
             className="space-y-6"
           >
-            <p className="text-lg text-black/70 dark:text-white/70 leading-relaxed text-justify">
+            <p className="text-lg text-black/70 dark:text-white/70 leading-relaxed">
               I am <strong className="text-black dark:text-white">Shamim Ahmed Robin</strong><span className="sr-only">, widely known as Shamim or Robin</span>. Recognized by clients worldwide for high-performance Web Development and strategic Social Media Management, I create digital experiences that look visually stunning and drive measurable, high-ROI business results.
             </p>
-            <p className="text-lg text-black/70 dark:text-white/70 leading-relaxed text-justify">
+            <p className="text-lg text-black/70 dark:text-white/70 leading-relaxed">
               Whether building ultra-fast Next.js full-stack applications, architecting custom e-commerce funnels, or scaling brands through data-backed Meta Ad campaigns, I deliver end-to-end excellence that bridges the <strong className="text-black dark:text-white">logic of code</strong> with the <strong className="text-black dark:text-white">psychology of growth marketing</strong>.
             </p>
           </motion.div>
@@ -37,7 +37,7 @@ export function About() {
           <motion.div
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.3 }}
             className="grid grid-cols-1 sm:grid-cols-2 gap-6"
           >
@@ -65,7 +65,7 @@ export function About() {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
+          viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.4 }}
           className="mt-14 flex justify-center"
         >
