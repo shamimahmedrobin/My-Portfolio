@@ -114,7 +114,7 @@ const jsonLd = {
         },
         {
           '@type': 'WebPage',
-          '@id': `${siteUrl}/experience`,
+          '@id': `${siteUrl}/#experience`,
           name: 'Experience',
           description: 'Professional career timeline and roles at StyleSphere, TrustShopBD, and Fiverr.',
           url: `${siteUrl}/#experience`,
