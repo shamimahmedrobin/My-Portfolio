@@ -36,7 +36,7 @@ const experiences: ExperienceItem[] = [
     id: 'stylesphere',
     company: 'StyleSphere',
     role: 'Founder & Lead Developer',
-    period: 'Jul 2024 – Present',
+    period: 'Jul 2026 – Present (building since 2024)',
     type: 'Full-time',
     location: 'Sylhet, Bangladesh (Hybrid)',
     url: 'https://stylesphere.com.bd',
