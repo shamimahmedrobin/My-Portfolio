@@ -258,7 +258,7 @@ ${content}
             <!-- Footer -->
             <tr>
               <td style="background-color: #f8fafc; padding: 14px 20px; border-top: 1px solid #e2e8f0; text-align: center; font-size: 12px; color: #94a3b8; line-height: 1.5;">
-                This notification was generated from your personal portfolio: <a href="https://shamimahmedrobin.vercel.app" style="color: #64748b; font-weight: 600; text-decoration: none;">shamimahmedrobin.vercel.app</a>
+                This notification was generated from your personal portfolio: <a href="https://shamimahmedrobin.is-a.dev" style="color: #64748b; font-weight: 600; text-decoration: none;">shamimahmedrobin.is-a.dev</a>
               </td>
             </tr>
           </table>
